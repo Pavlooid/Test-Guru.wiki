@@ -1,1 +1,1 @@
-![Test-Guru](https://github.com/Pavlooid/Test-Guru/assets/133648173/93028212-282f-45b4-97f0-c134fc9efbf8)
+![1](https://github.com/Pavlooid/Test-Guru/assets/133648173/e56c3e6d-52d7-4f52-abd7-2b3c734abc22)
